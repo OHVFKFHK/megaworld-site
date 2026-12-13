@@ -1,5 +1,4 @@
-[index2.html](https://github.com/user-attachments/files/36283299/index2.html)
-<!DOCTYPE html>
+
 <html lang="ru" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
