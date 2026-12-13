@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <html lang="ru" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -277,6 +277,9 @@
 
             <!-- Навигационные ссылки (Desktop) -->
             <nav class="hidden md:flex items-center gap-1.5 bg-white/[0.04] p-1.5 rounded-full border border-white/10">
+                <a href="#launcher" class="px-4 py-2 rounded-full text-sm font-medium text-amber-200 hover:bg-white/10 transition">
+                    Лаунчер
+                </a>
                 <a href="#privileges" class="px-4 py-2 rounded-full text-sm font-medium text-sky-100 hover:text-amber-200 hover:bg-white/10 transition">
                     Привилегии
                 </a>
@@ -305,7 +308,7 @@
 
     <main class="relative z-10">
         <!-- Hero-секция -->
-        <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+        <section class="pt-12 pb-14 sm:pt-20 sm:pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
             <!-- Бейдж сезона -->
             <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-gradient-to-r from-amber-500/15 via-purple-500/15 to-emerald-500/15 border border-amber-300/35 text-amber-100 text-xs sm:text-sm font-semibold mb-6 animate-float shadow-lg shadow-amber-500/10">
                 <i data-lucide="sparkles" class="w-4 h-4 text-amber-300"></i>
@@ -320,19 +323,23 @@
             </h1>
 
             <p class="max-w-2xl mx-auto text-sky-100/85 text-base sm:text-lg leading-relaxed mb-10">
-                Поддержи сервер <strong class="text-white font-semibold">MEGAWORLD</strong> и получи уникальные возможности.
+                Скачай фирменный лаунчер со сборкой или поддержи сервер <strong class="text-white font-semibold">MEGAWORLD</strong>.
                 Все привилегии действуют до конца новогоднего вайпа — <span class="font-mono text-amber-200 bg-amber-400/10 px-2.5 py-0.5 rounded-md border border-amber-300/35 font-semibold">01.03.2027</span>.
             </p>
 
             <!-- Кнопки действий -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                <a href="#launcher" class="w-full sm:w-auto px-8 py-4 rounded-full font-display font-bold text-sm uppercase tracking-wider text-slate-950 bg-gradient-to-r from-emerald-300 via-teal-300 to-amber-300 hover:from-emerald-200 hover:to-amber-200 shadow-xl shadow-emerald-500/25 hover:shadow-emerald-400/40 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="download" class="w-5 h-5 text-slate-900"></i>
+                    <span>Скачать лаунчер</span>
+                </a>
                 <a href="#privileges" class="w-full sm:w-auto px-8 py-4 rounded-full font-display font-bold text-sm uppercase tracking-wider text-slate-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-400 hover:from-amber-200 hover:to-yellow-300 shadow-xl shadow-amber-500/30 hover:shadow-amber-400/50 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2">
                     <i data-lucide="crown" class="w-5 h-5 text-slate-900"></i>
-                    <span>Выбрать привилегию</span>
+                    <span>Привилегии</span>
                 </a>
                 <button onclick="copyIP()" class="w-full sm:w-auto px-7 py-4 rounded-full font-semibold text-sm text-sky-100 glass-panel hover:bg-white/10 border border-sky-300/30 hover:border-amber-300/50 transition-all flex items-center justify-center gap-2.5 cursor-pointer">
                     <i data-lucide="gamepad-2" class="w-5 h-5 text-amber-300"></i>
-                    <span>Скопировать IP для входа</span>
+                    <span>Скопировать IP</span>
                 </button>
             </div>
 
@@ -376,6 +383,73 @@
                     </div>
                     <div class="w-full h-2.5 bg-[#070614] rounded-full overflow-hidden border border-white/10 p-[1px]">
                         <div id="season-progress-bar" class="h-full rounded-full season-progress-fill transition-all duration-1000" style="width: 15%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция скачивания MegaWorldLauncher -->
+        <section id="launcher" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-emerald-400/25 relative overflow-hidden shadow-2xl shadow-purple-950/40">
+                <div class="absolute -right-24 -top-24 w-80 h-80 bg-emerald-500/12 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -left-24 -bottom-24 w-80 h-80 bg-purple-600/12 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-4">
+                            <i data-lucide="package-check" class="w-4 h-4"></i>
+                            <span>Windows 10 / 11 • Автоустановка сборки</span>
+                        </div>
+                        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mb-3">
+                            Лаунчер <span class="bg-gradient-to-r from-emerald-300 via-amber-200 to-purple-300 bg-clip-text text-transparent">MegaWorldLauncher</span>
+                        </h2>
+                        <p class="text-sky-100/80 text-sm sm:text-base leading-relaxed mb-6">
+                            Скачай архив, распакуй в любую удобную папку и запусти <code class="font-mono text-amber-200 bg-white/10 px-1.5 py-0.5 rounded">MegaWorldLauncher.exe</code>. Сборка установится автоматически при первом запуске.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                            <div class="bg-[#070614]/85 border border-white/10 rounded-2xl p-3.5">
+                                <span class="font-display font-bold text-emerald-300 block mb-1">01. Скачай и распакуй</span>
+                                <p class="text-sky-200/75 leading-relaxed">Загрузи архив по кнопке и извлеки файлы в отдельную папку.</p>
+                            </div>
+                            <div class="bg-[#070614]/85 border border-white/10 rounded-2xl p-3.5">
+                                <span class="font-display font-bold text-purple-300 block mb-1">02. Запусти .exe</span>
+                                <p class="text-sky-200/75 leading-relaxed">Открой лаунчер — сборка и нужные файлы подтянутся сами.</p>
+                            </div>
+                            <div class="bg-[#070614]/85 border border-white/10 rounded-2xl p-3.5">
+                                <span class="font-display font-bold text-amber-300 block mb-1">03. Введи ник и играй</span>
+                                <p class="text-sky-200/75 leading-relaxed">Укажи свой никнейм, жми «Играть» и заходи на сервер.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-col gap-3.5 bg-[#070614]/80 border border-white/10 rounded-2xl p-5 sm:p-6">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-amber-200/80 flex items-center justify-between">
+                            <span>Прямая загрузка</span>
+                            <span class="text-emerald-300 font-mono">ZIP / EXE</span>
+                        </div>
+
+                        <a href="https://drive.google.com/uc?export=download&id=194NLwc18ZZZy_2AJcHy_ZKwHonRWj_1P"
+                           target="_blank"
+                           rel="noopener"
+                           onclick="notifyDownload('Google Диск')"
+                           class="w-full py-4 px-5 rounded-2xl font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-slate-950 bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-300 hover:from-emerald-200 hover:to-teal-200 shadow-lg shadow-emerald-500/25 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5">
+                            <i data-lucide="download-cloud" class="w-5 h-5 text-slate-950 shrink-0"></i>
+                            <span>Скачать (Google Диск)</span>
+                        </a>
+
+                        <a href="https://disk.yandex.by/d/2aezZpDJwDN4bg"
+                           target="_blank"
+                           rel="noopener"
+                           onclick="notifyDownload('Яндекс Диск')"
+                           class="w-full py-3.5 px-5 rounded-2xl font-semibold text-xs sm:text-sm text-sky-100 bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 hover:border-amber-300/50 transition-all flex items-center justify-center gap-2.5">
+                            <i data-lucide="hard-drive-download" class="w-4 h-4 text-amber-300 shrink-0"></i>
+                            <span>Зеркало (Яндекс Диск)</span>
+                        </a>
+
+                        <p class="text-[11px] text-sky-200/60 leading-relaxed pt-1">
+                            Если браузер или Windows SmartScreen предупредит о файле — нажми «Сохранить» или «Подробнее» → «Всё равно выполнить».
+                        </p>
                     </div>
                 </div>
             </div>
@@ -549,644 +623,488 @@
             </button>
 
             <div class="flex items-center gap-3 mb-4">
-                <div id="modal-icon-box" class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400/20 to-purple-500/20 border border-amber-300/35 flex items-center justify-center text-2xl">
+                <div id="modal-priv-icon" class="w-12 h-12 rounded-2xl bg-amber-400/15 border border-amber-300/30 flex items-center justify-center text-2xl">
                     👑
                 </div>
                 <div>
-                    <span id="modal-badge" class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Привилегия до 01.03.2027</span>
-                    <h3 id="modal-title" class="font-display font-extrabold text-xl text-white">Владыка</h3>
+                    <span id="modal-priv-eyebrow" class="text-[11px] uppercase tracking-wider text-amber-300 font-bold">Оформление доната</span>
+                    <h3 id="modal-priv-title" class="font-display font-bold text-xl text-white">Привилегия</h3>
                 </div>
             </div>
 
-            <div class="bg-[#080716] border border-white/10 rounded-2xl p-4 mb-5">
-                <div class="flex items-baseline justify-between mb-2">
-                    <span class="text-xs text-sky-200/70">Стоимость (до 01.03.2027):</span>
-                    <span id="modal-price" class="font-display font-black text-2xl text-amber-300">500₽</span>
-                </div>
-                <p id="modal-desc" class="text-xs sm:text-sm text-sky-100/85 leading-relaxed">
-                    Доступ к Fly, God, /repair. Действует до 01.03.2027.
-                </p>
+            <p id="modal-priv-desc" class="text-xs sm:text-sm text-sky-100/80 mb-5 leading-relaxed"></p>
+
+            <div class="bg-[#070614] border border-white/10 rounded-2xl p-4 mb-5 flex items-center justify-between">
+                <span class="text-xs text-sky-200/70">Срок действия: до <strong class="text-amber-200">01.03.2027</strong></span>
+                <span id="modal-priv-price" class="font-display font-extrabold text-lg sm:text-xl text-amber-300">0₽</span>
             </div>
 
-            <!-- Поле ввода никнейма -->
-            <div class="mb-5">
-                <label for="player-nickname" class="block text-xs font-semibold uppercase tracking-wider text-sky-200 mb-2">
-                    Ваш игровой ник в Minecraft
+            <form id="purchase-form" onsubmit="submitPurchase(event)" class="space-y-4">
+                <div>
+                    <label for="player-nickname" class="block text-xs font-semibold uppercase tracking-wider text-sky-200 mb-1.5">
+                        Ваш игровой никнейм или контакт в MAX
+                    </label>
+                    <input type="text" id="player-nickname" required minlength="2" maxlength="40" placeholder="Например: Steve_2026"
+                           class="w-full px-4 py-3 rounded-xl bg-[#070614] border border-white/15 focus:border-amber-300 focus:outline-none text-sm text-white placeholder-sky-200/35 transition">
+                </div>
+
+                <label class="flex items-start gap-2.5 text-xs text-sky-200/75 cursor-pointer select-none">
+                    <input type="checkbox" required class="mt-0.5 rounded accent-amber-400">
+                    <span>Я согласен с правилами сервера и понимаю условия активации до <strong>01.03.2027</strong>.</span>
                 </label>
-                <div class="relative">
-                    <input type="text" id="player-nickname" placeholder="Например: Steve_2027" maxlength="24"
-                        class="w-full bg-[#080716] border border-white/15 focus:border-amber-400 rounded-xl px-4 py-3 text-sm text-white placeholder-sky-200/35 outline-none transition font-mono">
-                    <i data-lucide="user" class="w-4 h-4 text-sky-200/45 absolute right-3.5 top-3.5"></i>
-                </div>
-                <p id="modal-instruction-text" class="text-[11px] text-sky-200/75 mt-2 leading-relaxed">
-                    Ник автоматически скопируется в буфер обмена — укажите его в комментарии при оплате на CloudTips или отправьте в чат MAX.
-                </p>
-            </div>
 
-            <!-- Кнопка перехода -->
-            <a id="modal-pay-link" href="#" target="_blank" rel="noopener noreferrer" onclick="handleProceedPayment()"
-               class="w-full py-3.5 px-6 rounded-full font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-slate-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-400 hover:from-amber-200 hover:to-yellow-300 shadow-lg shadow-amber-500/30 flex items-center justify-center gap-2 transition-all">
-                <span id="modal-btn-text">Перейти к оплате</span>
-                <i data-lucide="external-link" class="w-4 h-4"></i>
-            </a>
+                <button id="modal-submit-btn" type="submit" class="w-full py-3.5 px-5 rounded-xl font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-slate-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-400 hover:from-amber-200 hover:to-yellow-300 shadow-lg shadow-amber-500/25 transition cursor-pointer">
+                    Подтвердить заявку
+                </button>
+            </form>
         </div>
     </div>
 
     <!-- Информационное модальное окно (Правила / Политика / Контакты) -->
     <div id="info-modal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md" onclick="closeModalOnBackdrop(event, 'info-modal')">
-        <div class="modal-content w-full max-w-lg glass-panel border border-white/20 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+        <div class="modal-content w-full max-w-lg glass-panel border border-white/15 rounded-3xl p-6 sm:p-7 shadow-2xl relative">
             <button onclick="closeModal('info-modal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-sky-200 hover:text-white transition cursor-pointer">
                 <i data-lucide="x" class="w-5 h-5"></i>
             </button>
-            <h3 id="info-modal-title" class="font-display font-bold text-xl text-amber-300 mb-4">Правила сервера</h3>
-            <div id="info-modal-body" class="text-sm text-sky-100/85 space-y-3 leading-relaxed max-h-[65vh] overflow-y-auto pr-1">
-                <!-- Контент подставляется динамически -->
-            </div>
+            <h3 id="info-modal-title" class="font-display font-bold text-xl text-amber-300 mb-3">Информация</h3>
+            <div id="info-modal-body" class="text-sm text-sky-100/85 space-y-3 leading-relaxed"></div>
         </div>
     </div>
 
     <script>
-        // Инициализация иконок Lucide
-        lucide.createIcons();
+        const SERVER_IP = 'MEGAWORLDMEGA.aternos.me';
+        const WIPE_DATE = new Date('2027-03-01T00:00:00').getTime();
+        const SEASON_START = new Date('2026-12-01T00:00:00').getTime();
 
-        // Данные всех 9 привилегий с точными названиями, ценами, описаниями и ссылками
-        const privilegesData = [
+        const PRIVILEGES = [
             {
                 id: 'dragon',
-                name: 'Дракон',
-                price: '10₽',
-                numericPrice: 10,
-                icon: '🐉',
-                badge: 'Старт сезона',
-                badgeStyle: 'bg-rose-500/20 text-rose-300 border-rose-400/30',
-                cardHighlight: 'card-highlight-red',
-                descBold: 'До 01.03.2027.',
-                descText: 'Базовый стартовый статус на весь новогодний вайп.',
-                perks: ['Базовый стартовый статус Дракона', 'Срок действия: до 01.03.2027', 'Оформление через чат MAX'],
-                btnText: 'Оплатить в MAX',
-                btnType: 'red',
-                url: 'https://max.ru/join/guPraf_ktXg7cztVwUau78iPFCg2IHDrGJbY6Lq7tSQ',
-                categories: ['all', 'budget']
+                name: 'ДРАКОН',
+                emoji: '🐉',
+                priceLabel: '10₽',
+                periodLabel: '/ до 01.03.2027',
+                category: ['budget'],
+                highlight: 'card-highlight-red',
+                badge: 'СТАРТ СЕЗОНА',
+                ctaLabel: 'ОПЛАТИТЬ В MAX',
+                desc: 'До 01.03.2027. Базовый стартовый статус на весь новогодний вайп.',
+                features: [
+                    'Базовый стартовый статус Дракона',
+                    'Срок действия: до 01.03.2027',
+                    'Оформление через чат MAX'
+                ]
             },
             {
                 id: 'infinity',
-                name: 'Инфинити',
-                price: '50₽',
-                numericPrice: 50,
-                icon: '♾️',
-                badge: 'Комфорт',
-                badgeStyle: 'bg-sky-500/20 text-sky-300 border-sky-400/30',
-                cardHighlight: '',
-                descBold: 'До 01.03.2027.',
-                descText: 'Расширенные команды комфорта и выделенный префикс.',
-                perks: ['Расширенные команды комфорта', 'Выделенный префикс Инфинити', 'Действует до 01.03.2027'],
-                btnText: 'Купить',
-                btnType: 'purple',
-                url: 'https://pay.cloudtips.ru/p/acf3274b',
-                categories: ['all', 'budget']
+                name: 'ИНФИНИТИ',
+                emoji: '♾️',
+                priceLabel: '50₽',
+                periodLabel: '/ до 01.03.2027',
+                category: ['budget'],
+                highlight: 'card-highlight-purple',
+                badge: 'КОМФОРТ',
+                ctaLabel: 'КУПИТЬ',
+                desc: 'До 01.03.2027. Расширенные команды комфорта и выделенный префикс.',
+                features: [
+                    'Расширенные команды комфорта',
+                    'Выделенный префикс Инфинити',
+                    'Действует до 01.03.2027'
+                ]
             },
             {
                 id: 'krutak',
-                name: 'Крутак',
-                price: '100₽',
-                numericPrice: 100,
-                icon: '⚡',
-                badge: 'Выбор игроков',
-                badgeStyle: 'bg-emerald-500/20 text-emerald-300 border-emerald-400/30',
-                cardHighlight: '',
-                descBold: 'До 01.03.2027.',
-                descText: 'Повышенные лимиты приватов, точек дома и кит-наборы.',
-                perks: ['Повышенные лимиты приватов и точек дома', 'Специальные кит-наборы сезона', 'Действует до 01.03.2027'],
-                btnText: 'Купить',
-                btnType: 'purple',
-                url: 'https://pay.cloudtips.ru/p/acf3274b',
-                categories: ['all', 'budget']
+                name: 'КРУТАК',
+                emoji: '⚡',
+                priceLabel: '100₽',
+                periodLabel: '/ до 01.03.2027',
+                category: ['budget', 'popular'],
+                highlight: 'card-highlight-purple',
+                badge: 'ВЫБОР ИГРОКОВ',
+                ctaLabel: 'КУПИТЬ',
+                desc: 'До 01.03.2027. Повышенные лимиты приватов, точек дома и кит-наборы.',
+                features: [
+                    'Повышенные лимиты приватов и точек дома',
+                    'Специальные кит-наборы сезона',
+                    'Действует до 01.03.2027'
+                ]
             },
             {
-                id: 'megakrutak',
-                name: 'Мега крутак',
-                price: '200₽',
-                numericPrice: 200,
-                icon: '🔥',
-                badge: 'Выгодно',
-                badgeStyle: 'bg-purple-500/20 text-purple-300 border-purple-400/30',
-                cardHighlight: 'card-highlight-purple',
-                descBold: 'До 01.03.2027.',
-                descText: 'Продвинутый набор возможностей и приоритет входа на сервер.',
-                perks: ['Продвинутый набор возможностей', 'Приоритет входа на заполненный сервер', 'Действует до 01.03.2027'],
-                btnText: 'Купить',
-                btnType: 'purple',
-                url: 'https://pay.cloudtips.ru/p/acf3274b',
-                categories: ['all', 'budget']
+                id: 'mega-krutak',
+                name: 'МЕГА КРУТАК',
+                emoji: '🔥',
+                priceLabel: '200₽',
+                periodLabel: '/ до 01.03.2027',
+                category: ['budget', 'popular'],
+                highlight: 'card-highlight-purple',
+                badge: 'ВЫГОДНО',
+                ctaLabel: 'КУПИТЬ',
+                desc: 'До 01.03.2027. Продвинутый набор возможностей и приоритет входа на сервер.',
+                features: [
+                    'Продвинутый набор возможностей',
+                    'Приоритет входа на заполненный сервер',
+                    'Действует до 01.03.2027'
+                ]
             },
             {
                 id: 'vladyka',
-                name: 'Владыка',
-                price: '500₽',
-                numericPrice: 500,
-                icon: '👑',
+                name: 'ВЛАДЫКА',
+                emoji: '👑',
+                priceLabel: '500₽',
+                periodLabel: '/ до 01.03.2027',
+                category: ['popular'],
+                highlight: 'card-highlight-gold',
                 badge: 'ХИТ СЕЗОНА',
-                badgeStyle: 'bg-amber-400/20 text-amber-200 border-amber-300/50',
-                cardHighlight: 'card-highlight-gold',
-                descBold: 'Доступ к Fly, God, /repair.',
-                descText: 'Действует до 01.03.2027.',
-                perks: ['Полный доступ к /fly (полёт)', 'Режим бессмертия /god', 'Мгновенная починка /repair (до 01.03.27)'],
-                btnText: 'Купить',
-                btnType: 'gold',
-                url: 'https://pay.cloudtips.ru/p/acf3274b',
-                categories: ['all', 'popular']
+                ctaLabel: 'КУПИТЬ',
+                desc: 'Доступ к Fly, God, /repair. Действует до 01.03.2027.',
+                features: [
+                    'Полный доступ к /fly (полёт)',
+                    'Режим бессмертия /god',
+                    'Мгновенная починка /repair (до 01.03.27)'
+                ]
             },
             {
-                id: 'secret',
-                name: 'Секретный донат',
-                price: '550₽',
-                numericPrice: 550,
-                icon: '🎁',
+                id: 'secret-donate',
+                name: 'СЕКРЕТНЫЙ ДОНАТ',
+                emoji: '🎁',
+                priceLabel: '550₽',
+                periodLabel: '/ до 01.03.2027',
+                category: ['popular'],
+                highlight: 'card-highlight-purple',
                 badge: 'СЕКРЕТ 2026',
-                badgeStyle: 'bg-fuchsia-500/20 text-fuchsia-200 border-fuchsia-400/45',
-                cardHighlight: 'card-highlight-purple',
-                descBold: 'Эксклюзивная привилегия до 01.03.2027.',
-                descText: 'Точный набор бонусов раскрывается после оплаты.',
-                perks: ['Уникальные скрытые возможности', 'Точный набор раскрывается после оплаты', 'Действует до 01.03.2027'],
-                btnText: 'Купить',
-                btnType: 'purple',
-                url: 'https://pay.cloudtips.ru/p/acf3274b',
-                categories: ['all', 'popular']
+                ctaLabel: 'КУПИТЬ',
+                desc: 'Эксклюзивная привилегия до 01.03.2027. Точный набор бонусов раскрывается после оплаты.',
+                features: [
+                    'Уникальные скрытые возможности',
+                    'Точный набор раскрывается после оплаты',
+                    'Действует до 01.03.2027'
+                ]
             },
             {
-                id: 'talisman',
-                name: 'Талисмано сфершик',
-                price: '600₽',
-                numericPrice: 600,
-                icon: '🔮',
+                id: 'talisman-spheric',
+                name: 'ТАЛИСМАНО СФЕРШИК',
+                emoji: '🔮',
+                priceLabel: '600₽',
+                periodLabel: '/ до 01.03.2027',
+                category: ['popular'],
+                highlight: 'card-highlight-gold',
                 badge: 'МАКСИМУМ',
-                badgeStyle: 'bg-amber-400/25 text-amber-200 border-amber-300/60',
-                cardHighlight: 'card-highlight-gold',
-                descBold: 'Максимальный статус до 01.03.2027.',
-                descText: 'Уникальные талисманы, сферы и полный доступ.',
-                perks: ['Уникальные талисманы и сферы', 'Полный доступ ко всем функциям', 'Максимальный статус до 01.03.2027'],
-                btnText: 'Купить',
-                btnType: 'gold',
-                url: 'https://pay.cloudtips.ru/p/acf3274b',
-                categories: ['all', 'popular']
+                ctaLabel: 'КУПИТЬ',
+                desc: 'Максимальный статус до 01.03.2027. Уникальные талисманы, сферы и полный доступ.',
+                features: [
+                    'Уникальные талисманы и сферы',
+                    'Полный доступ ко всем функциям',
+                    'Максимальный статус до 01.03.2027'
+                ]
             },
             {
                 id: 'youtuber',
-                name: 'Ютубер',
-                price: '—',
-                numericPrice: 9999,
-                icon: '▶️',
-                badge: 'Бесплатно / Медиа',
-                badgeStyle: 'bg-rose-500/20 text-rose-300 border-rose-400/30',
-                cardHighlight: 'card-highlight-red',
-                descBold: 'Только если записываешь видео на YouTube',
-                descText: 'и кидаешь их в MAX чат. Особые привилегии по согласованию.',
-                perks: ['Запись видеороликов на YouTube', 'Отправка ссылок в официальный MAX чат', 'Особые привилегии по согласованию'],
-                btnText: 'Получить в MAX',
-                btnType: 'red',
-                url: 'https://max.ru/join/guPraf_ktXg7cztVwUau78iPFCg2IHDrGJbY6Lq7tSQ',
-                categories: ['all', 'media']
+                name: 'ЮТУБЕР',
+                emoji: '▶️',
+                priceLabel: 'БЕСПЛАТНО / МЕДИА',
+                periodLabel: '/ бесплатно за контент',
+                category: ['media'],
+                highlight: 'card-highlight-red',
+                badge: 'БЕСПЛАТНО / МЕДИА',
+                ctaLabel: 'ПОЛУЧИТЬ В MAX',
+                desc: 'Только если записываешь видео на YouTube и кидаешь их в MAX чат. Особые привилегии по согласованию.',
+                features: [
+                    'Запись видеороликов на YouTube',
+                    'Отправка ссылок в официальный MAX чат',
+                    'Особые привилегии по согласованию'
+                ]
             },
             {
-                id: 'multiblogger',
-                name: 'Мульти блогер',
-                price: '—',
-                numericPrice: 10000,
-                icon: '🎬',
-                badge: 'Бесплатно / Медиа Pro',
-                badgeStyle: 'bg-rose-500/20 text-rose-300 border-rose-400/30',
-                cardHighlight: 'card-highlight-red',
-                descBold: 'Только если записываешь видео на разные платформы',
-                descText: 'и кидаешь их в MAX чат. Особые условия и бонусы по согласованию.',
-                perks: ['YouTube, TikTok, Shorts, Reels и др.', 'Отправка роликов в официальный MAX чат', 'Особые условия и бонусы по согласованию'],
-                btnText: 'Получить в MAX',
-                btnType: 'red',
-                url: 'https://max.ru/join/guPraf_ktXg7cztVwUau78iPFCg2IHDrGJbY6Lq7tSQ',
-                categories: ['all', 'media']
+                id: 'multi-blogger',
+                name: 'МУЛЬТИ БЛОГЕР',
+                emoji: '🎬',
+                priceLabel: 'БЕСПЛАТНО / МЕДИА PRO',
+                periodLabel: '/ бесплатно за контент',
+                category: ['media'],
+                highlight: 'card-highlight-red',
+                badge: 'БЕСПЛАТНО / МЕДИА PRO',
+                ctaLabel: 'ПОЛУЧИТЬ В MAX',
+                desc: 'Только если записываешь видео на разные платформы и кидаешь их в MAX чат. Особые условия и бонусы по согласованию.',
+                features: [
+                    'YouTube, TikTok, Shorts, Reels и др.',
+                    'Отправка роликов в официальный MAX чат',
+                    'Особые условия и бонусы по согласованию'
+                ]
             }
         ];
 
-        // Рендер карточек привилегий + 3D tilt-эффект
-        function renderPrivileges(filter = 'all') {
-            const grid = document.getElementById('privileges-grid');
-            grid.innerHTML = '';
-
-            const filtered = privilegesData.filter(item => item.categories.includes(filter));
-
-            filtered.forEach(item => {
-                const isRed = item.btnType === 'red';
-                const isGold = item.btnType === 'gold';
-
-                let btnClasses = 'bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white shadow-lg shadow-purple-600/30 hover:shadow-purple-500/50';
-                if (isRed) {
-                    btnClasses = 'bg-gradient-to-r from-rose-500 to-red-500 hover:from-rose-400 hover:to-red-400 text-white shadow-lg shadow-rose-500/30 hover:shadow-rose-500/50';
-                } else if (isGold) {
-                    btnClasses = 'bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-400 hover:from-amber-200 hover:to-yellow-300 text-slate-950 shadow-lg shadow-amber-500/30 hover:shadow-amber-400/50';
-                }
-
-                const cardHTML = `
-                    <div class="privilege-card tilt-card ${item.cardHighlight} rounded-3xl p-6 sm:p-7 flex flex-col justify-between overflow-hidden">
-                        <div class="card-shine"></div>
-                        <div>
-                            <!-- Верхняя строка: иконка и бейдж -->
-                            <div class="flex items-center justify-between gap-2 mb-5">
-                                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-white/10 to-white/[0.02] border border-white/15 flex items-center justify-center text-2xl shadow-inner">
-                                    ${item.icon}
-                                </div>
-                                <span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider border ${item.badgeStyle}">
-                                    ${item.badge}
-                                </span>
-                            </div>
-
-                            <!-- Название и цена -->
-                            <h3 class="font-display font-extrabold text-xl text-amber-300 uppercase tracking-wide mb-2">
-                                ${item.name}
-                            </h3>
-                            <div class="flex items-baseline gap-2 mb-5">
-                                <span class="font-display font-black text-3xl sm:text-4xl text-white">${item.price}</span>
-                                ${item.price !== '—' ? '<span class="text-xs text-sky-200/65 font-medium">/ до 01.03.2027</span>' : '<span class="text-xs text-emerald-300/80 font-medium">/ бесплатно за контент</span>'}
-                            </div>
-
-                            <!-- Основное описание -->
-                            <div class="bg-[#070614]/80 border border-white/10 rounded-2xl p-4 mb-5 text-sm text-sky-100/85 leading-relaxed">
-                                <strong class="text-white font-semibold">${item.descBold}</strong> ${item.descText}
-                            </div>
-
-                            <!-- Список преимуществ -->
-                            <ul class="space-y-2.5 mb-7 text-xs sm:text-sm text-sky-100/80">
-                                ${item.perks.map(perk => `
-                                    <li class="flex items-start gap-2.5">
-                                        <i data-lucide="check-circle-2" class="w-4 h-4 ${isRed ? 'text-rose-400' : isGold ? 'text-amber-300' : 'text-emerald-400'} shrink-0 mt-0.5"></i>
-                                        <span>${perk}</span>
-                                    </li>
-                                `).join('')}
-                            </ul>
-                        </div>
-
-                        <!-- Кнопка покупки -->
-                        <button onclick="openPurchaseModal('${item.id}')"
-                            class="w-full py-3.5 px-5 rounded-full font-display font-bold text-xs sm:text-sm uppercase tracking-wider ${btnClasses} transition-all transform active:scale-95 flex items-center justify-center gap-2 cursor-pointer">
-                            <span>${item.btnText}</span>
-                            <i data-lucide="${isRed ? 'message-circle' : 'shopping-bag'}" class="w-4 h-4"></i>
-                        </button>
-                    </div>
-                `;
-                grid.insertAdjacentHTML('beforeend', cardHTML);
-            });
-
-            lucide.createIcons();
-            attachTiltEffect();
-        }
-
-        // 3D-эффект наклона карточек при наведении курсора
-        function attachTiltEffect() {
-            const cards = document.querySelectorAll('.tilt-card');
-            cards.forEach(card => {
-                card.addEventListener('mousemove', (e) => {
-                    const rect = card.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    const centerX = rect.width / 2;
-                    const centerY = rect.height / 2;
-                    const rotateX = ((y - centerY) / centerY) * -5;
-                    const rotateY = ((x - centerX) / centerX) * 5;
-                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
-                });
-                card.addEventListener('mouseleave', () => {
-                    card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
-                });
-            });
-        }
-
-        // Логика переключения вкладок фильтрации
-        document.querySelectorAll('.filter-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.filter-btn').forEach(b => {
-                    b.classList.remove('bg-gradient-to-r', 'from-purple-600', 'to-indigo-600', 'text-white', 'shadow-lg', 'shadow-purple-600/30');
-                    b.classList.add('text-sky-200', 'hover:text-white', 'hover:bg-white/5');
-                });
-                btn.classList.add('bg-gradient-to-r', 'from-purple-600', 'to-indigo-600', 'text-white', 'shadow-lg', 'shadow-purple-600/30');
-                btn.classList.remove('text-sky-200', 'hover:text-white', 'hover:bg-white/5');
-
-                renderPrivileges(btn.dataset.filter);
-            });
-        });
-
-        // Открытие модального окна оформления привилегии
-        let currentSelectedPrivilege = null;
-
-        function openPurchaseModal(id) {
-            const item = privilegesData.find(p => p.id === id);
-            if (!item) return;
-            currentSelectedPrivilege = item;
-
-            document.getElementById('modal-icon-box').textContent = item.icon;
-            document.getElementById('modal-badge').textContent = `${item.badge} • До 01.03.2027`;
-            document.getElementById('modal-title').textContent = item.name;
-            document.getElementById('modal-price').textContent = item.price;
-            document.getElementById('modal-desc').innerHTML = `<strong class="text-white">${item.descBold}</strong> ${item.descText}`;
-            document.getElementById('modal-btn-text').textContent = item.btnText;
-            document.getElementById('modal-pay-link').href = item.url;
-
-            const isMax = item.btnType === 'red';
-            const payLink = document.getElementById('modal-pay-link');
-            const instructionText = document.getElementById('modal-instruction-text');
-
-            if (isMax) {
-                payLink.className = 'w-full py-3.5 px-6 rounded-full font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-white bg-gradient-to-r from-rose-500 to-red-500 hover:from-rose-400 hover:to-red-400 shadow-lg shadow-rose-500/30 flex items-center justify-center gap-2 transition-all';
-                instructionText.textContent = 'Ваш ник будет скопирован в буфер обмена. Перейдите в официальный MAX чат сервера и отправьте свой никнейм вместе со ссылкой на видео (или чеком для Дракона).';
-            } else {
-                payLink.className = 'w-full py-3.5 px-6 rounded-full font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-slate-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-400 hover:from-amber-200 hover:to-yellow-300 shadow-lg shadow-amber-500/30 flex items-center justify-center gap-2 transition-all';
-                instructionText.textContent = `Ваш ник автоматически скопируется в буфер обмена — обязательно вставьте его в комментарий при оплате на CloudTips за «${item.name}» (${item.price}).`;
+        const INFO_CONTENT = {
+            rules: {
+                title: 'Правила сервера MEGAWORLD',
+                body: `
+                    <p>1. Запрещено использование читов, X-Ray, дюпов и стороннего ПО, дающего нечестное преимущество.</p>
+                    <p>2. Уважайте других игроков и администрацию: без токсичности, спама и оскорблений в чате.</p>
+                    <p>3. Привилегии действуют до планового новогоднего вайпа <strong>01.03.2027</strong>.</p>
+                `
+            },
+            policy: {
+                title: 'Политика сезона и покупок',
+                body: `
+                    <p>Все сезонные привилегии активируются в рамках новогоднего сезона 2026–2027 и действуют до <strong>01.03.2027 00:00</strong>.</p>
+                    <p>Медиа-статусы выдаются бесплатно за публикацию контента и отправку ссылок/роликов в официальный MAX чат.</p>
+                `
+            },
+            contacts: {
+                title: 'Контакты проекта MEGAWORLD',
+                body: `
+                    <p>Адрес сервера (Java 1.21.11): <strong class="font-mono text-amber-200">${SERVER_IP}</strong></p>
+                    <p>Оформление донатов и отправка видео по медиа-программам проходят через официальный чат MAX и администрацию MEGAWORLD.</p>
+                `
             }
+        };
 
-            const savedNick = localStorage.getItem('megaworld_nick') || '';
-            document.getElementById('player-nickname').value = savedNick;
+        let toastTimeout = null;
 
-            document.getElementById('purchase-modal').classList.add('active');
-        }
-
-        function handleProceedPayment() {
-            const nickInput = document.getElementById('player-nickname');
-            const nick = nickInput.value.trim();
-            if (nick) {
-                localStorage.setItem('megaworld_nick', nick);
-                copyTextToClipboard(nick);
-                showToast('Ник скопирован для оплаты!', `Укажите «${nick}» в комментарии`);
-            } else {
-                showToast('Переход к оформлению', 'Не забудьте указать ваш Minecraft-ник!');
-            }
-        }
-
-        // Информационные модальные окна в футере
-        function openInfoModal(type) {
-            const titleEl = document.getElementById('info-modal-title');
-            const bodyEl = document.getElementById('info-modal-body');
-
-            if (type === 'rules') {
-                titleEl.textContent = 'Правила сервера MEGAWORLD';
-                bodyEl.innerHTML = `
-                    <p><strong class="text-white">1. Честная игра:</strong> Запрещено использование любых читов, X-Ray текстур-паков, автокликеров и стороннего ПО, дающего преимущество.</p>
-                    <p><strong class="text-white">2. Уважение в чате:</strong> Запрещены оскорбления игроков и администрации, спам, флуд и реклама сторонних ресурсов.</p>
-                    <p><strong class="text-white">3. Использование привилегий:</strong> Команды <span class="font-mono text-sky-300">/fly</span>, <span class="font-mono text-sky-300">/god</span> и <span class="font-mono text-sky-300">/repair</span> запрещено использовать для гриферства или помехи честным игрокам в PvP-зонах.</p>
-                    <p><strong class="text-white">4. Срок вайпа:</strong> Текущий новогодний сезон завершается <strong class="text-amber-300">01.03.2027</strong>. Все приобретённые привилегии действуют ровно до этого вайпа.</p>
-                `;
-            } else if (type === 'policy') {
-                titleEl.textContent = 'Политика и условия доната';
-                bodyEl.innerHTML = `
-                    <p>Все платежи являются добровольной поддержкой развития проекта <strong class="text-white">MEGAWORLD</strong> (Новогодний сезон 2026).</p>
-                    <p>После совершения перевода через <strong class="text-purple-300">CloudTips</strong> или согласования в <strong class="text-rose-300">MAX</strong> привилегия активируется на указанный вами игровой никнейм.</p>
-                    <p>Срок действия всех привилегий — <strong class="text-amber-300">до следующего вайпа (01.03.2027)</strong>. Возврат средств после выдачи внутриигровых прав не производится.</p>
-                `;
-            } else if (type === 'contacts') {
-                titleEl.textContent = 'Контакты и связь с администрацией';
-                bodyEl.innerHTML = `
-                    <p>Официальный чат сообщества и выдачи медиа-привилегий в мессенджере <strong class="text-white">MAX</strong>:</p>
-                    <a href="https://max.ru/join/guPraf_ktXg7cztVwUau78iPFCg2IHDrGJbY6Lq7tSQ" target="_blank" rel="noopener noreferrer"
-                       class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-rose-500/20 border border-rose-400/40 text-rose-200 hover:bg-rose-500/30 font-semibold transition my-2">
-                        <i data-lucide="message-circle" class="w-4 h-4"></i>
-                        <span>Открыть MAX чат MEGAWORLD</span>
-                    </a>
-                    <p class="pt-2">IP адрес сервера (Minecraft Java 1.21.11): <span class="font-mono text-sky-300">MEGAWORLDMEGA.aternos.me</span></p>
-                `;
-            }
-
-            document.getElementById('info-modal').classList.add('active');
-            lucide.createIcons();
-        }
-
-        function closeModal(modalId) {
-            document.getElementById(modalId).classList.remove('active');
-        }
-
-        function closeModalOnBackdrop(event, modalId) {
-            if (event.target.id === modalId) {
-                closeModal(modalId);
-            }
-        }
-
-        // Закрытие по клавише Escape
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeModal('purchase-modal');
-                closeModal('info-modal');
-            }
-        });
-
-        // Копирование текста (с надёжным fallback через execCommand для iframe)
-        function copyTextToClipboard(text) {
-            const textarea = document.createElement('textarea');
-            textarea.value = text;
-            textarea.style.position = 'fixed';
-            textarea.style.left = '-9999px';
-            document.body.appendChild(textarea);
-            textarea.select();
-            try {
-                document.execCommand('copy');
-            } catch (err) {
-                if (navigator.clipboard) {
-                    navigator.clipboard.writeText(text).catch(() => {});
-                }
-            }
-            document.body.removeChild(textarea);
-        }
-
-        function copyIP() {
-            const ip = 'MEGAWORLDMEGA.aternos.me';
-            copyTextToClipboard(ip);
-            showToast('IP сервера скопирован!', `${ip} — вставьте в Minecraft 1.21.11`);
-        }
-
-        // Всплывающее уведомление
-        let toastTimeout;
         function showToast(title, desc) {
             const toast = document.getElementById('toast');
             document.getElementById('toast-title').textContent = title;
             document.getElementById('toast-desc').textContent = desc;
-
             toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
             clearTimeout(toastTimeout);
             toastTimeout = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
                 toast.classList.add('translate-y-24', 'opacity-0');
-            }, 3400);
+            }, 2800);
         }
 
-        // Живой таймер обратного отсчёта до 01.03.2027 00:00:00 + прогресс-бар сезона
-        function initCountdown() {
-            const seasonStart = new Date('2026-12-01T00:00:00').getTime();
-            const targetTime = new Date('2027-03-01T00:00:00').getTime();
+        function copyIP() {
+            navigator.clipboard.writeText(SERVER_IP).then(() => {
+                showToast('IP скопирован!', SERVER_IP);
+            }).catch(() => {
+                showToast('Адрес сервера', SERVER_IP);
+            });
+        }
 
-            function update() {
-                const now = Date.now();
-                const diff = Math.max(0, targetTime - now);
+        function notifyDownload(sourceName) {
+            showToast('Открыта загрузка лаунчера', `Источник: ${sourceName}`);
+        }
 
-                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-                const mins = Math.floor((diff / 1000 / 60) % 60);
-                const secs = Math.floor((diff / 1000) % 60);
-
-                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
-                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
-                document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
-                document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
-
-                // Расчёт прогресса сезона от 01.12.2026 до 01.03.2027
-                const totalDuration = targetTime - seasonStart;
-                const elapsed = Math.min(Math.max(0, now - seasonStart), totalDuration);
-                const percent = Math.min(100, Math.max(5, Math.round((elapsed / totalDuration) * 100)));
-
-                const barEl = document.getElementById('season-progress-bar');
-                const labelEl = document.getElementById('season-progress-label');
-                if (barEl && labelEl) {
-                    barEl.style.width = `${percent}%`;
-                    labelEl.textContent = diff === 0 ? 'Сезон завершён!' : `Прошло ${percent}% сезона`;
-                }
+        function getCtaClasses(ctaLabel) {
+            if (ctaLabel.includes('MAX')) {
+                return 'bg-gradient-to-r from-rose-500 to-red-500 hover:from-rose-400 hover:to-red-400 text-white shadow-lg shadow-rose-600/30';
             }
-            update();
-            setInterval(update, 1000);
+            if (ctaLabel === 'КУПИТЬ') {
+                return 'bg-gradient-to-r from-purple-600 via-violet-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white shadow-lg shadow-purple-600/30';
+            }
+            return 'bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-400 hover:from-amber-200 hover:to-yellow-300 text-slate-950 shadow-lg shadow-amber-500/25';
         }
 
-        // Генерация неоновой новогодней гирлянды в шапке
+        function renderPrivileges(filter = 'all') {
+            const grid = document.getElementById('privileges-grid');
+            const filtered = filter === 'all'
+                ? PRIVILEGES
+                : PRIVILEGES.filter(p => p.category.includes(filter));
+
+            grid.innerHTML = filtered.map(item => `
+                <article class="privilege-card ${item.highlight} rounded-3xl p-6 flex flex-col justify-between overflow-hidden" data-tilt>
+                    <div class="card-shine"></div>
+                    <div>
+                        <div class="flex items-start justify-between gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-white/[0.06] border border-white/10 flex items-center justify-center text-xl shadow-inner shrink-0">
+                                ${item.emoji}
+                            </div>
+                            <span class="px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-bold uppercase tracking-wider bg-white/[0.05] border border-white/15 text-sky-100 text-right">
+                                ${item.badge}
+                            </span>
+                        </div>
+
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-white uppercase tracking-tight mb-2">
+                            ${item.name}
+                        </h3>
+
+                        <div class="flex flex-wrap items-baseline gap-2 mb-5">
+                            <span class="font-display font-black text-2xl sm:text-3xl text-white">
+                                ${item.priceLabel}
+                            </span>
+                            <span class="text-xs text-sky-200/65 font-medium">
+                                ${item.periodLabel}
+                            </span>
+                        </div>
+
+                        <div class="bg-[#070614]/85 border border-white/10 rounded-2xl p-4 mb-5">
+                            <p class="text-xs sm:text-sm text-sky-100/85 leading-relaxed">${item.desc}</p>
+                        </div>
+
+                        <ul class="space-y-2.5 text-xs sm:text-sm text-sky-100/80 mb-6">
+                            ${item.features.map(feat => `
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                                    <span>${feat}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+
+                    <button onclick="openPurchaseModal('${item.id}')"
+                            class="w-full py-3.5 px-5 rounded-2xl font-display font-bold text-xs sm:text-sm uppercase tracking-wider transition-all cursor-pointer flex items-center justify-center gap-2 ${getCtaClasses(item.ctaLabel)}">
+                        <span>${item.ctaLabel}</span>
+                    </button>
+                </article>
+            `).join('');
+
+            lucide.createIcons();
+            attachTiltEffects();
+        }
+
+        function attachTiltEffects() {
+            document.querySelectorAll('[data-tilt]').forEach(card => {
+                card.addEventListener('mousemove', e => {
+                    const rect = card.getBoundingClientRect();
+                    const x = (e.clientX - rect.left) / rect.width - 0.5;
+                    const y = (e.clientY - rect.top) / rect.height - 0.5;
+                    card.style.transform = `perspective(900px) rotateX(${(-y * 7).toFixed(2)}deg) rotateY(${(x * 7).toFixed(2)}deg) translateY(-3px)`;
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = '';
+                });
+            });
+        }
+
+        function openPurchaseModal(id) {
+            const priv = PRIVILEGES.find(p => p.id === id);
+            if (!priv) return;
+            document.getElementById('modal-priv-icon').textContent = priv.emoji;
+            document.getElementById('modal-priv-eyebrow').textContent = priv.ctaLabel.includes('MAX') ? 'Заявка через MAX' : 'Оформление доната';
+            document.getElementById('modal-priv-title').textContent = priv.name;
+            document.getElementById('modal-priv-desc').textContent = priv.desc;
+            document.getElementById('modal-priv-price').textContent = priv.priceLabel;
+            document.getElementById('modal-submit-btn').textContent = priv.ctaLabel;
+            document.getElementById('purchase-modal').classList.add('active');
+        }
+
+        function openInfoModal(key) {
+            const info = INFO_CONTENT[key];
+            if (!info) return;
+            document.getElementById('info-modal-title').textContent = info.title;
+            document.getElementById('info-modal-body').innerHTML = info.body;
+            document.getElementById('info-modal').classList.add('active');
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+        }
+
+        function closeModalOnBackdrop(event, id) {
+            if (event.target.id === id) closeModal(id);
+        }
+
+        function submitPurchase(event) {
+            event.preventDefault();
+            const nick = document.getElementById('player-nickname').value.trim();
+            const privName = document.getElementById('modal-priv-title').textContent;
+            closeModal('purchase-modal');
+            document.getElementById('purchase-form').reset();
+            showToast(`Заявка: ${privName}`, `Указано: ${nick}`);
+        }
+
+        function updateCountdown() {
+            const now = Date.now();
+            const diff = Math.max(0, WIPE_DATE - now);
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+            document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+
+            const totalSeason = Math.max(1, WIPE_DATE - SEASON_START);
+            const elapsed = Math.min(totalSeason, Math.max(0, now - SEASON_START));
+            const pct = Math.round((elapsed / totalSeason) * 100);
+            document.getElementById('season-progress-bar').style.width = `${pct}%`;
+            document.getElementById('season-progress-label').textContent = `${pct}% сезона пройдено`;
+        }
+
         function initGarland() {
             const bar = document.getElementById('garland-bar');
-            if (!bar) return;
-            const colors = [
-                { bg: '#ffd700', shadow: '0 0 10px #ffd700' },
-                { bg: '#a855f7', shadow: '0 0 10px #a855f7' },
-                { bg: '#34d399', shadow: '0 0 10px #34d399' },
-                { bg: '#38bdf8', shadow: '0 0 10px #38bdf8' },
-                { bg: '#fb7185', shadow: '0 0 10px #fb7185' }
-            ];
-            const count = Math.max(18, Math.floor(window.innerWidth / 55));
-            bar.innerHTML = '';
-            for (let i = 0; i < count; i++) {
-                const c = colors[i % colors.length];
-                const bulb = document.createElement('span');
-                bulb.className = 'bulb';
-                bulb.style.backgroundColor = c.bg;
-                bulb.style.boxShadow = c.shadow;
-                bulb.style.animationDelay = `${(i % 5) * 0.45}s`;
-                bar.appendChild(bulb);
-            }
+            const colors = ['#ffd700', '#10b981', '#a855f7', '#38bdf8', '#fb7185'];
+            const count = 28;
+            bar.innerHTML = Array.from({ length: count }, (_, i) => {
+                const color = colors[i % colors.length];
+                const delay = (i * 0.17).toFixed(2);
+                return `<span class="bulb" style="background:${color}; box-shadow: 0 0 8px ${color}; animation-delay:${delay}s;"></span>`;
+            }).join('');
         }
 
-        // Интерактивный снегопад, звёздная пыль и золотые искры на HTML5 Canvas
-        function initSnowCanvas() {
+        function initSnow() {
             const canvas = document.getElementById('snow-canvas');
             const ctx = canvas.getContext('2d');
-            let width, height;
-            let flakes = [];
-            let stars = [];
-            let mouse = { x: -9999, y: -9999 };
+            let width = (canvas.width = window.innerWidth);
+            let height = (canvas.height = window.innerHeight);
 
-            window.addEventListener('mousemove', (e) => {
-                mouse.x = e.clientX;
-                mouse.y = e.clientY;
-            });
-            window.addEventListener('mouseleave', () => {
-                mouse.x = -9999;
-                mouse.y = -9999;
-            });
-
-            function resize() {
+            window.addEventListener('resize', () => {
                 width = canvas.width = window.innerWidth;
                 height = canvas.height = window.innerHeight;
-            }
-            window.addEventListener('resize', () => {
-                resize();
-                initGarland();
             });
-            resize();
 
-            // Мерцающая звёздная пыль на фоне
-            const starCount = Math.min(70, Math.floor(width / 18));
-            for (let i = 0; i < starCount; i++) {
-                stars.push({
-                    x: Math.random() * width,
-                    y: Math.random() * height * 0.75,
-                    r: Math.random() * 1.3 + 0.3,
-                    phase: Math.random() * Math.PI * 2,
-                    speed: Math.random() * 0.03 + 0.01
-                });
-            }
-
-            // Снежинки и золотые искры
-            const flakeCount = Math.min(115, Math.floor(width / 12));
-            for (let i = 0; i < flakeCount; i++) {
-                const isGold = Math.random() > 0.8;
-                flakes.push({
-                    x: Math.random() * width,
-                    y: Math.random() * height,
-                    r: isGold ? Math.random() * 2.2 + 1.1 : Math.random() * 2.6 + 0.8,
-                    speedY: isGold ? Math.random() * 0.55 + 0.2 : Math.random() * 0.95 + 0.35,
-                    speedX: (Math.random() - 0.5) * 0.45,
-                    opacity: Math.random() * 0.65 + 0.2,
-                    isGold,
-                    phase: Math.random() * Math.PI * 2
-                });
-            }
+            const flakes = Array.from({ length: 65 }, () => ({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                r: Math.random() * 2.4 + 0.8,
+                vy: Math.random() * 0.9 + 0.4,
+                vx: (Math.random() - 0.5) * 0.4,
+                alpha: Math.random() * 0.6 + 0.25,
+                gold: Math.random() > 0.82
+            }));
 
             function draw() {
                 ctx.clearRect(0, 0, width, height);
-
-                // Отрисовка звёздной пыли
-                for (let s of stars) {
-                    s.phase += s.speed;
-                    const alpha = 0.2 + 0.5 * Math.abs(Math.sin(s.phase));
-                    ctx.beginPath();
-                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-                    ctx.fillStyle = `rgba(255, 250, 230, ${alpha})`;
-                    ctx.fill();
-                }
-
-                // Отрисовка снежинок и золотых искр
-                for (let f of flakes) {
-                    f.phase += 0.02;
-                    const dx = f.x - mouse.x;
-                    const dy = f.y - mouse.y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-                    if (dist < 115 && dist > 0) {
-                        const force = (115 - dist) / 115;
-                        f.x += (dx / dist) * force * 2.2;
-                        f.y += (dy / dist) * force * 1.4;
+                for (const f of flakes) {
+                    f.y += f.vy;
+                    f.x += f.vx;
+                    if (f.y > height) {
+                        f.y = -6;
+                        f.x = Math.random() * width;
                     }
+                    if (f.x < 0) f.x = width;
+                    if (f.x > width) f.x = 0;
 
                     ctx.beginPath();
                     ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-                    if (f.isGold) {
-                        const pulseOpacity = f.opacity * (0.7 + 0.3 * Math.sin(f.phase * 2));
-                        ctx.fillStyle = `rgba(255, 215, 0, ${pulseOpacity})`;
-                        ctx.shadowColor = 'rgba(255, 215, 0, 0.75)';
-                        ctx.shadowBlur = 8;
-                    } else {
-                        ctx.fillStyle = `rgba(186, 230, 253, ${f.opacity})`;
-                        ctx.shadowBlur = 0;
-                    }
+                    ctx.fillStyle = f.gold
+                        ? `rgba(255, 215, 0, ${f.alpha})`
+                        : `rgba(226, 240, 255, ${f.alpha})`;
                     ctx.fill();
-                    ctx.shadowBlur = 0;
-
-                    f.y += f.speedY;
-                    f.x += f.speedX + Math.sin(f.phase) * 0.28;
-
-                    if (f.y > height + 8) {
-                        f.y = -8;
-                        f.x = Math.random() * width;
-                    }
-                    if (f.x > width + 8) f.x = -8;
-                    if (f.x < -8) f.x = width + 8;
                 }
                 requestAnimationFrame(draw);
             }
             draw();
         }
 
-        // Запуск всех модулей после загрузки страницы
-        window.addEventListener('DOMContentLoaded', () => {
-            initGarland();
-            renderPrivileges('all');
-            initCountdown();
-            initSnowCanvas();
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active', 'bg-gradient-to-r', 'from-purple-600', 'to-indigo-600', 'text-white', 'shadow-lg', 'shadow-purple-600/30');
+                    b.classList.add('text-sky-200');
+                });
+                btn.classList.add('active', 'bg-gradient-to-r', 'from-purple-600', 'to-indigo-600', 'text-white', 'shadow-lg', 'shadow-purple-600/30');
+                btn.classList.remove('text-sky-200');
+                renderPrivileges(btn.dataset.filter);
+            });
         });
+
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                closeModal('purchase-modal');
+                closeModal('info-modal');
+            }
+        });
+
+        initGarland();
+        initSnow();
+        renderPrivileges('all');
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        lucide.createIcons();
     </script>
 </body>
 </html>
